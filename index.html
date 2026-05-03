@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lula Derma – Dermatología & Estética Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ═══ SVG ICON DEFS (reutilizables) ═══ -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="icon-wa" viewBox="0 0 32 32">
+      <path fill="currentColor"
+        d="M16 0C7.163 0 0 7.163 0 16c0 2.83.737 5.486 2.027 7.797L.075 31.31a.667.667 0 00.814.814l7.513-1.952A15.934 15.934 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 01-6.773-1.853l-.486-.29-4.78 1.244 1.245-4.666-.317-.503A13.267 13.267 0 012.667 16C2.667 8.636 8.636 2.667 16 2.667S29.333 8.636 29.333 16 23.364 29.333 16 29.333z" />
+      <path fill="currentColor"
+        d="M23.3 19.176c-.397-.199-2.344-1.156-2.707-1.288-.362-.133-.626-.199-.889.199-.264.397-1.022 1.288-1.253 1.553-.23.264-.462.297-.859.099-.397-.199-1.676-.617-3.192-1.967-1.18-1.05-1.975-2.347-2.206-2.744-.23-.397-.024-.612.173-.81.178-.178.397-.463.595-.694.199-.23.264-.397.397-.661.133-.265.066-.497-.033-.695-.099-.199-.889-2.147-1.22-2.942-.32-.773-.647-.668-.889-.68-.23-.012-.496-.015-.76-.015-.265 0-.694.099-.1058.497-.364.397-1.386 1.354-1.386 3.302 0 1.948 1.419 3.83 1.617 4.094.199.265 2.793 4.263 6.766 5.98.946.409 1.683.652 2.258.834.949.302 1.813.259 2.496.157.762-.114 2.344-.959 2.675-1.884.33-.926.33-1.72.231-1.884-.099-.165-.363-.264-.76-.463z" />
+    </symbol>
+    <symbol id="icon-ig" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+    </symbol>
+    <symbol id="icon-fb" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+    </symbol>
+  </svg>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav id="navbar">
+    <a href="#" class="logo">Lula <span>Derma</span></a>
+    <!-- Desktop links -->
+    <ul class="nav-links-desktop">
+      <li><a href="#hero">Inicio</a></li>
+      <li><a href="#servicios">Tratamientos</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#testimonios">Opiniones</a></li>
+      <li><a href="#ubicacion">Contacto</a></li>
+      <li><a href="https://wa.me/524497959317?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Lula%20Derma"
+          class="btn-nav" target="_blank" style="display:inline-flex;align-items:center;gap:7px;"><svg width="15"
+            height="15">
+            <use href="#icon-wa" />
+          </svg>Agendar cita</a></li>
+    </ul>
+    <!-- Hamburger button -->
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile full-screen overlay — OUTSIDE nav, direct child of body -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul class="mobile-menu-links">
+      <li><a href="#hero">Inicio</a></li>
+      <li><a href="#servicios">Tratamientos</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#testimonios">Opiniones</a></li>
+      <li><a href="#ubicacion">Contacto</a></li>
+      <li>
+        <a href="https://wa.me/524497959317?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Lula%20Derma"
+          target="_blank" class="mobile-menu-cta">
+          <svg width="20" height="20">
+            <use href="#icon-wa" />
+          </svg>
+          Agendar cita
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Dermatología & Estética Premium</div>
+      <h1 class="hero-title">
+        Tu piel sana,<br>
+        <em>luminosa y segura</em><br>
+        comienza aquí
+      </h1>
+      <p class="hero-sub">
+        Tratamientos dermatológicos y estéticos personalizados con resultados visibles desde las primeras sesiones.
+      </p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/524497959317?text=Hola%2C%20quiero%20agendar%20mi%20cita%20en%20Lula%20Derma"
+          target="_blank" class="btn-primary">
+          <svg width="22" height="22">
+            <use href="#icon-wa" />
+          </svg>
+          Agendar por WhatsApp
+        </a>
+        <a href="#servicios" class="btn-secondary">
+          Ver tratamientos
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">SCROLL</div>
+  </section>
+
+  <!-- ═══ SOCIAL PROOF STRIP ═══ -->
+  <div id="social-strip">
+    <div class="strip-inner">
+      <div class="strip-stat reveal">
+        <span class="num">⭐ 4.9</span>
+        <span class="lbl">Calificación promedio</span>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-stat reveal reveal-delay-1">
+        <span class="num">+40</span>
+        <span class="lbl">Pacientes satisfechos</span>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-stat reveal reveal-delay-2">
+        <span class="num">100%</span>
+        <span class="lbl">Atención personalizada</span>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-reviews reveal reveal-delay-3">
+        <div class="strip-review-card">
+          <div class="stars">★★★★★</div>
+          <p>Resultados visibles desde la primera sesión</p>
+        </div>
+        <div class="strip-review-card">
+          <div class="stars">★★★★★</div>
+          <p>La atención es increíble, 100% recomendada</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ AUTORIDAD ═══ -->
+  <section id="autoridad">
+    <div class="autoridad-inner container">
+      <div class="autoridad-image-wrap reveal">
+        <div class="autoridad-img-frame">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=800&q=85&fit=crop&crop=faces,top"
+            alt="Especialista en dermatología – Lula Derma" loading="lazy" width="800" height="1067">
+        </div>
+        <div class="autoridad-badge">
+          <div class="badge-icon">🏆</div>
+          <div class="badge-text">
+            <div class="t">Especialista Certificada</div>
+            <div class="s">Dermatología & Estética</div>
+          </div>
+        </div>
+      </div>
+      <div class="autoridad-text reveal reveal-delay-1">
+        <span class="section-label">Quiénes somos</span>
+        <h2 class="section-title">Ciencia, tecnología<br>y <em style="font-style:italic;color:var(--sky)">cuidado
+            real</em> para tu piel</h2>
+        <p class="section-sub">
+          En Lula Derma combinamos ciencia, tecnología y estética para cuidar tu piel de forma segura y efectiva. Cada
+          tratamiento es diseñado a la medida de tu piel, tus objetivos y tu bienestar.
+        </p>
+        <div class="certs">
+          <span class="cert-chip">✓ Dermatología Clínica</span>
+          <span class="cert-chip">✓ Estética Avanzada</span>
+          <span class="cert-chip">✓ Tecnología Láser</span>
+          <span class="cert-chip">✓ Tratamientos Seguros</span>
+          <span class="cert-chip">✓ Resultados Comprobados</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICIOS ═══ -->
+  <section id="servicios">
+    <div class="container">
+      <span class="section-label reveal">Nuestros tratamientos</span>
+      <h2 class="section-title reveal reveal-delay-1">Soluciones para cada<br>necesidad de tu piel</h2>
+      <p class="section-sub reveal reveal-delay-2">Tratamientos dermatológicos y estéticos diseñados con tecnología de
+        vanguardia y respaldo médico especializado.</p>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80&fit=crop"
+              alt="Tratamiento para acné" loading="lazy" width="600" height="400">
+            <span class="svc-badge">Popular</span>
+          </div>
+          <div class="service-card-body">
+            <h3>Tratamiento para Acné</h3>
+            <p>Protocolo médico personalizado para controlar y eliminar el acné desde la raíz, mejorando la textura y
+              tono de tu piel.</p>
+            <a href="https://wa.me/524497959317?text=Hola%2C%20me%20interesa%20el%20tratamiento%20para%20acn%C3%A9"
+              target="_blank" class="service-cta">Consultar precio →</a>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card-img">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80&fit=crop"
+              alt="Eliminación de manchas" loading="lazy" width="600" height="400">
+          </div>
+          <div class="service-card-body">
+            <h3>Eliminación de Manchas</h3>
+            <p>Tecnología avanzada para reducir y eliminar manchas solares, de acné y melasma, logrando una piel
+              uniforme y luminosa.</p>
+            <a href="https://wa.me/524497959317?text=Hola%2C%20me%20interesa%20la%20eliminaci%C3%B3n%20de%20manchas"
+              target="_blank" class="service-cta">Consultar precio →</a>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-card-img">
+            <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?w=600&q=80&fit=crop"
+              alt="Rejuvenecimiento facial" loading="lazy" width="600" height="400">
+          </div>
+          <div class="service-card-body">
+            <h3>Rejuvenecimiento Facial</h3>
+            <p>Procedimientos no invasivos que estimulan el colágeno y restauran la firmeza, vitalidad y juventud de tu
+              rostro.</p>
+            <a href="https://wa.me/524497959317?text=Hola%2C%20me%20interesa%20el%20rejuvenecimiento%20facial"
+              target="_blank" class="service-cta">Consultar precio →</a>
+          </div>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=600&q=80&fit=crop"
+              alt="Limpieza profunda facial" loading="lazy" width="600" height="400">
+          </div>
+          <div class="service-card-body">
+            <h3>Limpieza Profunda</h3>
+            <p>Tratamiento facial que purifica, destapa poros y elimina impurezas dejando tu piel fresca, oxigenada y
+              radiante.</p>
+            <a href="https://wa.me/524497959317?text=Hola%2C%20me%20interesa%20la%20limpieza%20profunda" target="_blank"
+              class="service-cta">Consultar precio →</a>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card-img">
+            <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=600&q=80&fit=crop"
+              alt="Tratamientos láser dermatológicos" loading="lazy" width="600" height="400">
+            <span class="svc-badge">Tecnología avanzada</span>
+          </div>
+          <div class="service-card-body">
+            <h3>Tratamientos Láser</h3>
+            <p>Tecnología de punta para tratamientos de depilación, manchas y rejuvenecimiento con resultados precisos y
+              duraderos.</p>
+            <a href="https://wa.me/524497959317?text=Hola%2C%20me%20interesan%20los%20tratamientos%20l%C3%A1ser"
+              target="_blank" class="service-cta">Consultar precio →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ RESULTADOS ═══ -->
+  <section id="resultados">
+    <div class="container">
+      <span class="section-label reveal">Antes & Después</span>
+      <h2 class="section-title reveal reveal-delay-1">Resultados que<br><em
+          style="font-style:italic;color:var(--sky)">hablan por sí solos</em></h2>
+      <p class="section-sub reveal reveal-delay-2">Casos reales de nuestros pacientes. Los resultados pueden variar
+        según cada caso.</p>
+      <div class="resultados-grid">
+        <div class="result-card reveal">
+          <div class="result-split">
+            <div class="result-half before">
+              <img src="https://cdn.pixabay.com/photo/2020/05/04/08/34/face-5128291_960_720.jpg"
+                alt="Antes – acné" loading="lazy">
+              <div class="result-half-inner"></div>
+              <span class="result-label">Antes</span>
+            </div>
+            <div class="result-half after">
+              <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&q=75&fit=crop"
+                alt="Después – acné" loading="lazy">
+              <div class="result-half-inner"></div>
+              <span class="result-label">Después</span>
+            </div>
+          </div>
+          <div class="result-divider"></div>
+          <div class="result-title">Tratamiento Anti-Acné · 8 semanas</div>
+        </div>
+        <div class="result-card reveal reveal-delay-1">
+          <div class="result-split">
+            <div class="result-half before">
+              <img src="https://images.unsplash.com/photo-1542893561-09-0d3d85be58?w=400&q=75&fit=crop"
+                alt="Antes – manchas" loading="lazy">
+              <div class="result-half-inner"></div>
+              <span class="result-label">Antes</span>
+            </div>
+            <div class="result-half after">
+              <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&q=75&fit=crop"
+                alt="Después – manchas" loading="lazy">
+              <div class="result-half-inner"></div>
+              <span class="result-label">Después</span>
+            </div>
+          </div>
+          <div class="result-divider"></div>
+          <div class="result-title">Eliminación de Manchas · 6 sesiones</div>
+        </div>
+        <div class="result-card reveal reveal-delay-2">
+          <div class="result-split">
+            <div class="result-half before">
+              <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=400&q=75&fit=crop"
+                alt="Antes – rejuvenecimiento" loading="lazy">
+              <div class="result-half-inner"></div>
+              <span class="result-label">Antes</span>
+            </div>
+            <div class="result-half after">
+              <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?w=400&q=75&fit=crop"
+                alt="Después – rejuvenecimiento" loading="lazy">
+              <div class="result-half-inner"></div>
+              <span class="result-label">Después</span>
+            </div>
+          </div>
+          <div class="result-divider"></div>
+          <div class="result-title">Rejuvenecimiento Facial · 4 sesiones</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIOS ═══ -->
+  <section id="testimonios">
+    <div class="container">
+      <span class="section-label reveal">Lo que dicen nuestros pacientes</span>
+      <h2 class="section-title reveal reveal-delay-1">Historias reales,<br>resultados reales</h2>
+      <div class="test-grid">
+        <div class="test-card reveal">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">Probé muchos tratamientos y aquí fue donde realmente vi resultados. Mi piel mejoró
+            increíblemente en pocas sesiones. ¡Los recomiendo 100%!</p>
+          <div class="test-author">
+            <div class="test-avatar">MG</div>
+            <div>
+              <div class="test-name">María G.</div>
+              <div class="test-date">Tratamiento anti-acné</div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card reveal reveal-delay-1">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">Atención muy profesional y personalizada. Desde la primera consulta me explicaron todo el
+            proceso. Los resultados fueron visibles desde la segunda sesión.</p>
+          <div class="test-author">
+            <div class="test-avatar">AL</div>
+            <div>
+              <div class="test-name">Ana L.</div>
+              <div class="test-date">Eliminación de manchas</div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card reveal reveal-delay-2">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">Me encanta el ambiente de la clínica y la calidez del equipo. El rejuvenecimiento facial
+            que me hicieron fue increíble. Mi piel luce como nunca.</p>
+          <div class="test-author">
+            <div class="test-avatar">PV</div>
+            <div>
+              <div class="test-name">Patricia V.</div>
+              <div class="test-date">Rejuvenecimiento facial</div>
+            </div>
+          </div>
+        </div>
+        <div class="test-card reveal reveal-delay-3">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">Llevaba años con manchas que no desaparecían con nada. En Lula Derma encontré la
+            solución. El trato es excelente y el resultado superó mis expectativas.</p>
+          <div class="test-author">
+            <div class="test-avatar">CR</div>
+            <div>
+              <div class="test-name">Carmen R.</div>
+              <div class="test-date">Limpieza profunda + manchas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DIFERENCIADORES ═══ -->
+  <section id="diferenciadores">
+    <div class="container">
+      <span class="section-label reveal">¿Por qué elegirnos?</span>
+      <h2 class="section-title reveal reveal-delay-1">Tu piel merece<br>lo mejor</h2>
+      <div class="diff-grid">
+        <div class="diff-card reveal">
+          <div class="diff-icon">🎯</div>
+          <h3>Atención Personalizada</h3>
+          <p>Cada paciente es único. Diseñamos un protocolo exclusivo adaptado a tu tipo de piel y objetivos
+            específicos.</p>
+        </div>
+        <div class="diff-card reveal reveal-delay-1">
+          <div class="diff-icon">⚡</div>
+          <h3>Tecnología Avanzada</h3>
+          <p>Equipos de última generación y técnicas innovadoras que garantizan resultados superiores con mínima
+            molestia.</p>
+        </div>
+        <div class="diff-card reveal reveal-delay-2">
+          <div class="diff-icon">📈</div>
+          <h3>Resultados Visibles</h3>
+          <p>Protocolos clínicamente probados que entregan mejoras reales y medibles desde las primeras sesiones.</p>
+        </div>
+        <div class="diff-card reveal reveal-delay-3">
+          <div class="diff-icon">🛡️</div>
+          <h3>Seguridad Médica</h3>
+          <p>Todos los tratamientos son realizados bajo estrictos protocolos de seguridad con supervisión médica
+            especializada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA FUERTE ═══ -->
+  <section id="cta-fuerte">
+    <div class="container cta-inner" style="text-align:center;">
+      <span class="cta-urgency reveal">⏰ Cupos limitados esta semana</span>
+      <h2 class="section-title reveal reveal-delay-1">Agenda tu valoración hoy<br>y comienza tu cambio</h2>
+      <p class="section-sub reveal reveal-delay-2" style="margin:0 auto 40px; text-align:center;">Da el primer paso
+        hacia la piel que siempre has querido. Sin compromiso, sin espera.</p>
+      <div class="cta-offer reveal reveal-delay-3">
+        🎁 &nbsp; <strong>Primera valoración con diagnóstico personalizado</strong> &nbsp; — &nbsp; Precio especial de
+        lanzamiento
+      </div>
+      <br>
+      <a href="https://wa.me/524497959317?text=Hola%2C%20quiero%20agendar%20mi%20valoraci%C3%B3n%20en%20Lula%20Derma"
+        target="_blank" class="btn-wa-big reveal reveal-delay-4">
+        <svg width="24" height="24">
+          <use href="#icon-wa" />
+        </svg>
+        Agendar ahora por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══ UBICACIÓN ═══ -->
+  <section id="ubicacion">
+    <div class="container">
+      <span class="section-label reveal">Encuéntranos</span>
+      <h2 class="section-title reveal reveal-delay-1">Estamos cerca<br>de ti</h2>
+      <div class="ubicacion-grid">
+        <div class="map-frame reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3699.79!2d-102.316!3d21.901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDU0JzAzLjYiTiAxMDLCsDE4JzU3LjYiVw!5e0!3m2!1ses!2smx!4v1680000000000!5m2!1ses!2smx"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="contact-info reveal reveal-delay-1">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="lbl">Dirección</div>
+              <div class="val">Paseos de la Natividad 521, Fracc. Villa Natty,<br>CP 20984, Aguascalientes, Ags., México
+              </div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="lbl">Teléfono</div>
+              <div class="val"><a href="tel:+524497959317">+52 449 795 9317</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22">
+                <use href="#icon-wa" />
+              </svg>
+            </div>
+            <div>
+              <div class="lbl">WhatsApp</div>
+              <div class="val"><a href="https://wa.me/524497959317" target="_blank">+52 449 795 9317</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🗺️</div>
+            <div>
+              <div class="lbl">Ver en Google Maps</div>
+              <div class="val"><a href="https://maps.app.goo.gl/tT7YxAbb1MbFjVLs5" target="_blank">Abrir mapa →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FORMULARIO ═══ -->
+  <section id="formulario" style="background:var(--frost);">
+    <div class="container">
+      <div class="form-inner reveal">
+        <span class="section-label" style="text-align:center;display:block;">Contáctanos</span>
+        <h2 class="section-title" style="text-align:center;margin-bottom:8px;">¿Lista para empezar?</h2>
+        <p style="text-align:center;color:var(--text-mid);font-size:.9rem;margin-bottom:36px;">Déjanos tus datos y te
+          contactamos en menos de 24 horas.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre completo</label>
+            <input type="text" placeholder="Tu nombre">
+          </div>
+          <div class="form-group">
+            <label>Teléfono</label>
+            <input type="tel" placeholder="+52 449 000 0000">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Tratamiento de interés</label>
+          <select>
+            <option value="">Selecciona un tratamiento</option>
+            <option>Tratamiento para acné</option>
+            <option>Eliminación de manchas</option>
+            <option>Rejuvenecimiento facial</option>
+            <option>Limpieza profunda</option>
+            <option>Tratamientos láser</option>
+            <option>No sé / Quiero una valoración</option>
+          </select>
+        </div>
+        <p class="form-microcopy">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--sky)" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          </svg>
+          Tu información es privada y segura. Te contactamos en menos de 24h.
+        </p>
+        <button class="btn-form" onclick="handleFormSubmit(this)">Enviar solicitud</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">Lula <span>Derma</span></span>
+        <p class="footer-tagline">Cuidado dermatológico de confianza. Tu piel, nuestra prioridad.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#servicios">Tratamientos</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#testimonios">Opiniones</a></li>
+          <li><a href="#ubicacion">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+524497959317">+52 449 795 9317</a></li>
+          <li><a href="https://wa.me/524497959317" target="_blank"
+              style="display:inline-flex;align-items:center;gap:6px;"><svg width="14" height="14">
+                <use href="#icon-wa" />
+              </svg>WhatsApp</a></li>
+          <li><a href="https://maps.app.goo.gl/tT7YxAbb1MbFjVLs5" target="_blank">Ver ubicación</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Redes sociales</h4>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Instagram">
+            <svg width="18" height="18">
+              <use href="#icon-ig" />
+            </svg>
+          </a>
+          <a href="#" class="social-link" title="Facebook">
+            <svg width="18" height="18">
+              <use href="#icon-fb" />
+            </svg>
+          </a>
+          <a href="https://wa.me/524497959317" target="_blank" class="social-link" title="WhatsApp"
+            style="background:rgba(37,211,102,.15);border-color:rgba(37,211,102,.3);">
+            <svg width="18" height="18">
+              <use href="#icon-wa" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Lula Derma. Todos los derechos reservados. Diseñado por JD Solutions</span>
+      <span>Aguascalientes, México</span>
+    </div>
+  </footer>
+
+  <!-- ═══ FLOATING WHATSAPP ═══ -->
+  <div class="wa-float-wrap">
+  <a href="https://wa.me/524497959317?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20tratamientos%20de%20Lula%20Derma" target="_blank" class="wa-float" title="Escríbenos">
+    <span class="wa-tooltip">¡Escríbenos ahora!</span>
+    <svg width="30" height="30"><use href="#icon-wa"/></svg>
+  </a>
+</div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
